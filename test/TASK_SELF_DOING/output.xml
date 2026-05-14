@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-05-13T15:53:54.503284" rpa="false" schemaversion="5">
+<suite id="s1" name="TASK4" source="C:\Users\Admin\PycharmProjects\RoboFramework\TEST\TASK_SELF_DOING\TASK4.ROBOT">
+<test id="s1-t1" name="Iframe Handling Test" line="7">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-13T15:53:55.089632" level="INFO">Opening browser 'chrome' to base url 'https://the-internet.herokuapp.com/iframe'.</msg>
+<arg>https://the-internet.herokuapp.com/iframe</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-13T15:53:55.089202" elapsed="7.402200"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-13T15:54:02.492550" elapsed="0.057210"/>
+</kw>
+<kw name="Select Frame" owner="SeleniumLibrary">
+<msg time="2026-05-13T15:54:02.550912" level="INFO">Selecting frame 'id=mce_0_ifr'.</msg>
+<arg>id=mce_0_ifr</arg>
+<doc>Sets frame identified by ``locator`` as the current frame.</doc>
+<status status="PASS" start="2026-05-13T15:54:02.550281" elapsed="0.072674"/>
+</kw>
+<kw name="Clear Element Text" owner="SeleniumLibrary">
+<msg time="2026-05-13T15:54:02.773762" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-05-13T15:54:02.774078" level="FAIL">InvalidElementStateException: Message: invalid element state
+  (Session info: chrome=147.0.7727.102)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff62caaa8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff62caaa950+14eb0]
+	chromedriver!(No symbol) [0x7ff62c81d4d6]
+	chromedriver!(No symbol) [0x7ff62c86d6a2]
+	chromedriver!(No symbol) [0x7ff62c8a002a]
+	chromedriver!(No symbol) [0x7ff62c86aa46]
+	chromedriver!(No symbol) [0x7ff62c8c483b]
+	chromedriver!(No symbol) [0x7ff62c8690e8]
+	chromedriver!(No symbol) [0x7ff62c869fc3]
+	chromedriver!GetHandleVerifier [0x7ff62cdc0149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff62cdba715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff62cddc012+346572]
+	chromedriver!GetHandleVerifier [0x7ff62cac7cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff62cad087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff62cab40e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff62cab4296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff62ca98737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb79957374+14]
+	ntdll!RtlUserThreadStart [0x7ffb7a87cc91+21]
+</msg>
+<arg>id=tinymce</arg>
+<doc>Clears the value of the text-input-element identified by ``locator``.</doc>
+<status status="FAIL" start="2026-05-13T15:54:02.623636" elapsed="0.156916">InvalidElementStateException: Message: invalid element state
+  (Session info: chrome=147.0.7727.102)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff62caaa8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff62caaa950+14eb0]
+	chromedriver!(No symbol) [0x7ff62c81d4d6]
+	chromedriver!(No symbol) [0x7ff62c86d6a2]
+	chromedriver!(No symbol) [0x7ff62c8a002a]
+	chromedriver!(No symbol) [0x7ff62c86aa46]
+	chromedriver!(No symbol) [0x7ff62c8c483b]
+	chromedriver!(No symbol) [0x7ff62c8690e8]
+	chromedriver!(No symbol) [0x7ff62c869fc3]
+	chromedriver!GetHandleVerifier [0x7ff62cdc0149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff62cdba715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff62cddc012+346572]
+	chromedriver!GetHandleVerifier [0x7ff62cac7cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff62cad087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff62cab40e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff62cab4296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff62ca98737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb79957374+14]
+	ntdll!RtlUserThreadStart [0x7ffb7a87cc91+21]
+</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>id=tinymce</arg>
+<arg>Hello from Robot Framework</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-13T15:54:02.781094" elapsed="0.000093"/>
+</kw>
+<kw name="Unselect Frame" owner="SeleniumLibrary">
+<doc>Sets the main frame as the current frame.</doc>
+<status status="NOT RUN" start="2026-05-13T15:54:02.781637" elapsed="0.000058"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<arg>iframe_test.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-05-13T15:54:02.782033" elapsed="0.000056"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2026-05-13T15:54:02.782412" elapsed="0.000061"/>
+</kw>
+<status status="FAIL" start="2026-05-13T15:53:55.086975" elapsed="7.695953">InvalidElementStateException: Message: invalid element state
+  (Session info: chrome=147.0.7727.102)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff62caaa8e5+14e45]
+	chromedriver!GetHandleVerifier [0x7ff62caaa950+14eb0]
+	chromedriver!(No symbol) [0x7ff62c81d4d6]
+	chromedriver!(No symbol) [0x7ff62c86d6a2]
+	chromedriver!(No symbol) [0x7ff62c8a002a]
+	chromedriver!(No symbol) [0x7ff62c86aa46]
+	chromedriver!(No symbol) [0x7ff62c8c483b]
+	chromedriver!(No symbol) [0x7ff62c8690e8]
+	chromedriver!(No symbol) [0x7ff62c869fc3]
+	chromedriver!GetHandleVerifier [0x7ff62cdc0149+32a6a9]
+	chromedriver!GetHandleVerifier [0x7ff62cdba715+324c75]
+	chromedriver!GetHandleVerifier [0x7ff62cddc012+346572]
+	chromedriver!GetHandleVerifier [0x7ff62cac7cb5+32215]
+	chromedriver!GetHandleVerifier [0x7ff62cad087c+3addc]
+	chromedriver!GetHandleVerifier [0x7ff62cab40e4+1e644]
+	chromedriver!GetHandleVerifier [0x7ff62cab4296+1e7f6]
+	chromedriver!GetHandleVerifier [0x7ff62ca98737+2c97]
+	KERNEL32!BaseThreadInitThunk [0x7ffb79957374+14]
+	ntdll!RtlUserThreadStart [0x7ffb7a87cc91+21]
+</status>
+</test>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-05-13T15:54:02.785233" elapsed="2.334988"/>
+</kw>
+<doc>Iframe handling demo</doc>
+<status status="FAIL" start="2026-05-13T15:53:54.506616" elapsed="10.613785"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="TASK4" id="s1" pass="0" fail="1" skip="0">TASK4</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

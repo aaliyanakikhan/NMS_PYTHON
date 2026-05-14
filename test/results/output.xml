@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-05-14T12:50:29.166745" rpa="false" schemaversion="5">
+<suite id="s1" name="Task4" source="C:\Users\Admin\PycharmProjects\RoboFramework\TEST\task4.robot">
+<test id="s1-t1" name="Test List" line="5">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-05-14T12:50:29.259900" level="INFO">Apple</msg>
+<arg>${FRUIT}[0]</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-05-14T12:50:29.259132" elapsed="0.000884"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-05-14T12:50:29.260904" level="INFO">PineApple</msg>
+<arg>${FRUIT}[4]</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-05-14T12:50:29.260422" elapsed="0.000572"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${FRUIT}[0]</arg>
+<arg>Apple</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-05-14T12:50:29.261323" elapsed="0.000475"/>
+</kw>
+<kw name="Get Length" owner="BuiltIn">
+<msg time="2026-05-14T12:50:29.262797" level="INFO">Length is 5.</msg>
+<msg time="2026-05-14T12:50:29.263309" level="INFO">${len} = 5</msg>
+<var>${len}</var>
+<arg>${FRUIT}</arg>
+<doc>Returns and logs the length of the given item as an integer.</doc>
+<status status="PASS" start="2026-05-14T12:50:29.262151" elapsed="0.001226"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-05-14T12:50:29.264203" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${len}</arg>
+<arg>5</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-05-14T12:50:29.263723" elapsed="0.000584"/>
+</kw>
+<status status="PASS" start="2026-05-14T12:50:29.257761" elapsed="0.006899"/>
+</test>
+<status status="PASS" start="2026-05-14T12:50:29.170323" elapsed="0.095952"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Task4" id="s1" pass="1" fail="0" skip="0">Task4</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
